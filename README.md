@@ -5,12 +5,11 @@ An open-hardware breadboard board for the Microchip **dsPIC33CK256MC005**
 (30 main labs + 8 peripheral labs), in English and Thai.
 
 <p align="center">
-<img width="80%" height="900" alt="board_photo_top" src="https://github.com/user-attachments/assets/35e7eb04-6d97-450d-a986-01212d62d6b1" />
+  <img src="docs/images/board_photo_top.jpg" width="80%" alt="dsPIC33CK Nano prototype, top view: dsPIC33CK256MC005 in the middle, USB-C on the left, RESET and USER buttons, ICSP and UART headers on the right">
 </p>
 <p align="center">
-<img width="49%" height="900" alt="board_photo_angle_right" src="https://github.com/user-attachments/assets/164769d1-af94-44e0-8580-58e3663cf847" />
-
-<img width="49%" height="900" alt="board_photo_angle_left" src="https://github.com/user-attachments/assets/cfb63718-245b-42df-83e9-755a2c46567e" />
+  <img src="docs/images/board_photo_angle_right.jpg" width="49%" alt="dsPIC33CK Nano prototype seen from the USB-C end">
+  <img src="docs/images/board_photo_angle_left.jpg" width="49%" alt="dsPIC33CK Nano prototype seen from the header end, with the ICSP and UART pins">
 </p>
 <p align="center"><sub>The first rev A prototype, built and tested with the labs.</sub></p>
 
@@ -48,10 +47,9 @@ Each peripheral lab keeps the hardware driver in its own `.h` tab, so the `.ino`
 In the Arduino IDE, find them under *File → Examples → dsPIC33CK_Nano_Peripherals*.
 
 <p align="center">
-  <img width="30%" height="30%" alt="top3d" src="https://github.com/user-attachments/assets/61d52072-a63b-4255-a850-2b38f3572bfa" />
-  <img width="30%" height="30%" alt="bot3d" src="https://github.com/user-attachments/assets/aac6da92-d360-4d42-b4b3-660df40e92b5" />
+  <img src="docs/images/top3d.png" height="360" alt="Top view">
+  <img src="docs/images/bot3d.png" height="360" alt="Bottom view">
 </p>
-
 
 ### All labs
 
@@ -76,7 +74,7 @@ exercises and troubleshooting.
 ## 📌 Board pinout
 
 <p align="center">
-  <img width="2520" height="1970" alt="pinout" src="https://github.com/user-attachments/assets/e4b03df0-1ccf-4a64-b40e-b7506aa3ef32" />
+  <img src="docs/images/pinout.png" width="100%" alt="dsPIC33CK Nano pinout: J2 on the left, J3 on the right, USB-C at the top">
 </p>
 
 Left header **J2**, right header **J3**, both numbered from the USB-C end. The rows
@@ -150,8 +148,8 @@ LICENSE  NOTICE.md  LICENSES/  licensing and third-party notices
    **Programmer: Serial Bootloader (UART)** and the adapter's **Port**, then click Upload.
 
 <p align="center">
-  <img width="62%" height="555" alt="fw_upload_ide_settings" src="https://github.com/user-attachments/assets/1cb22c2e-9f7e-4a2f-96d7-00d4e8cb1fa6" />
-  <img width="33%" height="791" alt="fw_upload_j5_wiring" src="https://github.com/user-attachments/assets/811d510c-f6c8-4daf-9b6d-ac702a4179eb" />
+  <img src="docs/images/fw_upload_ide_settings.png" width="62%" alt="Arduino IDE Tools menu: Board dsPIC33CK Nano (dsPIC33CK256MC005), Port COM9, Bootloader Serial over J5 (UART 115200), Clock 100 MIPS, Programmer Serial Bootloader (UART)">
+  <img src="docs/images/fw_upload_j5_wiring.jpg" width="33%" alt="dsPIC33CK Nano connected to a USB-serial adapter through the J5 UART header">
 </p>
 <p align="center"><sub>Left: Arduino IDE settings for serial upload. Right: the board on a USB-serial adapter through J5.</sub></p>
 
