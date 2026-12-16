@@ -1,5 +1,7 @@
 # dsPIC33CK Nano
 
+https://jaypichet.github.io/dspic33ck-nano/
+
 An open-hardware breadboard board for the Microchip **dsPIC33CK256MC005**
 (100 MIPS dsPIC DSC), with an **Arduino-compatible core** and a **38-lab course**
 (30 main labs + 8 peripheral labs), in English and Thai.
